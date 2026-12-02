@@ -26,5 +26,7 @@ Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o
 **Ideas que voy a usar en el plan de acción**
 Acciones institucionales correspondientes
 Detección y alerta temprana: Preceptores y docentes monitorean la asistencia diaria y el desempeño, alertando oportunamente al Equipo Directivo, al Equipo de Orientación Escolar (EOE/DOE) o al Equipo de Definición de Trayectorias Educativas (EDTE)
+
 Elaboración de un Plan Personalizado de Acompañamiento: Diseñar e implementar un Plan de Continuidad Pedagógica Personalizado o Plan de Acompañamiento que incluya estrategias de intensificación, cursado a contraturno, tutorías académicas o apoyos complementarios
+
 Sistematización y registro formal en actas: Dejar constancia escrita de cada intervención, reunión y acuerdo institucional en actas individuales que deben archivarse en el legajo del estudiante
